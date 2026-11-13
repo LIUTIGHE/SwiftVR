@@ -1,6 +1,6 @@
 # M12 Roadmap — 500–600G System Milestone, Flicker, and Final Quality Recovery
 
-**Status:** M12-1 native-video **qualitative results reported by user on 2026-11-03** (see below); detailed server test logs and integrated compute report are not available here. Decoder training/weights and existing model source are unchanged. Next: **M12-2 temporal stability first, texture fidelity in parallel**.
+**Status (2026-11-13): PROJECT PAUSED / FROZEN.** The user completed M12-2 6k DDP training (actual global batch128) and inspected 249-frame Wetland1; brightness flicker is slightly reduced but persists, and some fine texture is lost. This file is a **historical experiment roadmap**, not an instruction to launch new training. Read **[SwiftVR ~10.15× frozen compression milestone](./SWIFTVR_10X_COMPRESSION_FROZEN_MILESTONE_2026-11-13.md)** first for the system-level result, evidence limitations, and restart checklist. Final ~572G is a same-protocol component-sum estimate, not an integrated FPS/4K certification.
 **Repository:** `LIUTIGHE/SwiftVR` fork ONLY, branch `research/m12-transformer-quality-recovery`, PR to the fork's own `main`. NEVER edit, push or PR upstream `H-oliday/SwiftVR`.
 **Previous milestone:** `docs/M11B_TRANSFORMER_V1_MILESTONE.md` and merged PR #4.
 
