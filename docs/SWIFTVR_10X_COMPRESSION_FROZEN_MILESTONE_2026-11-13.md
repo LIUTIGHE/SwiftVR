@@ -111,6 +111,7 @@ Two test sources:
 - [PR #1](https://github.com/LIUTIGHE/SwiftVR/pull/1), [PR #2](https://github.com/LIUTIGHE/SwiftVR/pull/2), [PR #3](https://github.com/LIUTIGHE/SwiftVR/pull/3) — early development, all merged in personal fork.
 - [PR #4](https://github.com/LIUTIGHE/SwiftVR/pull/4) — 614-commit historical training/architecture branch, merged into **fork main**, preserve historical lineage.
 - [PR #5](https://github.com/LIUTIGHE/SwiftVR/pull/5) — M12 quality/gate code, **Draft and not merged** at freeze time. Keep it intact.
+- **Frozen source snapshot:** fork branch [`milestone/swiftvr-10x-2026-11-13`](https://github.com/LIUTIGHE/SwiftVR/tree/milestone/swiftvr-10x-2026-11-13). This is the long-term resumption entrypoint; preserve it even if the working PR later advances. It contains code/docs only, not server checkpoint binaries.
 - [M11B Transformer milestone](./M11B_TRANSFORMER_V1_MILESTONE.md) and [M12 roadmap](./M12_TRANSFORMER_QUALITY_ROADMAP.md) provide lower-level operational detail. Other stage records: `docs/stage_a_audit.md`, `docs/stage_b_tiny_decoder.md`, `docs/shared_video_autoencoder.md`, `docs/m10_backbone_recovery.md`, `docs/m11_transformer_budget_gate.md`, `docs/m11b_s1_d0.md`, `docs/m11b_s1_d1.md`, `docs/m11b_s1_t1b.md`, `docs/REPOSITORY_LIFECYCLE.md`.
 
 ## 6. Restart recipe: verify in hours, not weeks
